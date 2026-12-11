@@ -88,7 +88,7 @@ fechar.addEventListener('click',() => {
     papainoel.style.transform = "scaleX(-1)"
     breakseal.style.opacity = "1"
     sealclip.style.opacity = "0"
-    void papainoel.offsetWidth
+    void papainoel.offsetWidth // ele pega a largura mas não guarda e descarta o resultado, apenas força o navegador a aplicar e registrar a posição inicial definida anteriormente
 
     
     papainoel.style.transition = "all 1.4s cubic-bezier(0.25, 1, 0.5, 1)"
@@ -139,17 +139,3 @@ function snowFlake(){
         snowFlake.remove()
     }, 2000) //  cada 2000 segundos ele remove a animação snoflake para nao consumir memoria
 }
-
-
-sino.addEventListener('click',() => {
-    if(musicaNatal.paused) {
-    musicaNatal.play()
-    sino.innerHTML = '<i class="fa-regular fa-bell"></i>';
-    } else {
-        musicaNatal.pause()
-        sino.innerHTML = '<i class="fa-regular fa-bell-slash"></i>';
-    }
-
-
-})
-   
