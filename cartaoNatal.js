@@ -7,7 +7,7 @@ let breakseal = document.getElementById("breakseal");
 let hohoho = new Audio('hohoho.mp3')
 let musicaNatal = new Audio("musica de natal.mp3")
 let animação = false
-let sino = document.getElementById("sino")
+let sinoNatalino = document.getElementById("sino")
 
 musicaNatal.loop = true
 
@@ -90,6 +90,7 @@ fechar.addEventListener('click',() => {
     sealclip.style.opacity = "0"
     void papainoel.offsetWidth // ele pega a largura mas não guarda e descarta o resultado, apenas força o navegador a aplicar e registrar a posição inicial definida anteriormente
 
+
     
     papainoel.style.transition = "all 1.4s cubic-bezier(0.25, 1, 0.5, 1)"
     papainoel.style.left = `${targetPos.x}px`
@@ -139,3 +140,17 @@ function snowFlake(){
         snowFlake.remove()
     }, 2000) //  cada 2000 segundos ele remove a animação snoflake para nao consumir memoria
 }
+
+
+sinoNatalino.addEventListener('click',() => {
+    if(musicaNatal.paused) {
+    musicaNatal.play()
+    sinoNatalino.innerHTML = '<i class="fa-regular fa-bell"></i>';
+    } else {
+        musicaNatal.pause()
+        sinoNatalino.innerHTML = '<i class="fa-regular fa-bell-slash"></i>';
+    }
+
+
+})
+   
