@@ -4,12 +4,12 @@ let fechar = document.getElementById("closebtn");
 let papainoel = document.getElementById("papainoel");
 let sealclip = document.querySelector(".clip");
 let breakseal = document.getElementById("breakseal");
-
-
-let hohoho = new Audio('hohoho.mp3') 
-
-
+let hohoho = new Audio('hohoho.mp3')
+let musicaNatal = new Audio("musica de natal.mp3")
 let animação = false
+let sino = document.getElementById("sino")
+
+musicaNatal.loop = true
 
 
 function getSealCoordinates() { // função que calcula as cordenadas do da posição do clip, 
@@ -139,3 +139,17 @@ function snowFlake(){
         snowFlake.remove()
     }, 2000) //  cada 2000 segundos ele remove a animação snoflake para nao consumir memoria
 }
+
+
+sino.addEventListener('click',() => {
+    if(musicaNatal.paused) {
+    musicaNatal.play()
+    sino.innerHTML = '<i class="fa-regular fa-bell"></i>';
+    } else {
+        musicaNatal.pause()
+        sino.innerHTML = '<i class="fa-regular fa-bell-slash"></i>';
+    }
+
+
+})
+   
