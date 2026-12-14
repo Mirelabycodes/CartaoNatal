@@ -47,7 +47,7 @@ Feito com espírito natalino! 🎅🎄
 
 # 🎬 Vídeo de referência
 
-O vídeo abaixo foi utilizado como inspiração para o desenvolvimento do projeto.
+O vídeo abaixo foi utilizado como base para o desenvolvimento do projeto.
 
 https://www.youtube.com/watch?v=YKS2UJSZ_UE&t=10s
 
