@@ -3,7 +3,8 @@
 Um cartão de Natal digital feito para transmitir uma mensagem Natalina e de boas festas
 
 
-![Uploading Gravação de Tela 2026-12-14 145202.gif…]()
+<img width="400" height="227" alt="Demo GIF" src="https://github.com/user-attachments/assets/a24d4eda-93e5-4630-b708-8ee10133726c" />
+
 
 
 
